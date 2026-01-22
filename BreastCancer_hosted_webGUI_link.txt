@@ -1,0 +1,6 @@
+Name: Ibeh Emmanuel
+Matric Number: 22CH032014
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application: https://breast-cancer-afilakaprecious-22ch031981.onrender.com
+GitHub repository link: git remote add origin https://github.com/icekidfire/Breast_Cancer.git
